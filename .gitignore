@@ -1,0 +1,8 @@
+target/
+evosuite-tests/
+evosuite-report/
+cp.txt
+.idea/
+.vscode/
+*.log
+Thumbs.db
